@@ -38,7 +38,7 @@
 
 ---
 
-## 🌈 Extras
+## Extras
 
 - 🎯 I tinker with Raspberry Pi and Cisco networks
 - 📊 I analyze data with Pandas, NumPy, and Plotly
